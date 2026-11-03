@@ -12,6 +12,8 @@ import subprocess
 import tarfile
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = {
     "bin/run-veramesh-gateway.sh": ("packaging/synology-gateway/run-veramesh-gateway.sh", 0o755),
